@@ -22,6 +22,12 @@ Some of the more commonly-used diagram editing features are:
 
 Each node in the diagram has a contextual menu which you can access by right-clicking on the node. 
 
+### Annotations
+
+### Occurrences
+
+### Compose
+
 If you choose the **Compose** option, you can select some Graphol-specific drawing features to help you to rapidly perform commonly recurring tasks.
 
 ![](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/contextual-menu.png)

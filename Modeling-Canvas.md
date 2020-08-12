@@ -49,3 +49,7 @@ Here are some examples of the Graphol drawing features which you can use through
 white or black node labeled ‘exists’ to be added to the diagram, linked to the selected node through an input edge
 * you can switch the direction of the role, which inverts the domain and range restriction nodes
 * you can switch the label of a hexagon or a box, which instantly changes the kind of operator represented by that node. This operation is syntactically controlled in real-time by the system: Eddy is provided with a context-aware mechanism that prevents the user from selecting an operator node type that would result in the composition of an invalid Graphol expression
+
+### Refactor
+
+Assume you want to change the IRI of an entity in the ontology. This change obviously needs to be repeated for every occurrence of a node representing the IRI that is being updated. The **Refactor** option allows you to perform the change only once, since it automatically propagates them throughout the ontology. 

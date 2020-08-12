@@ -22,21 +22,10 @@ Some of the more commonly-used diagram editing features are:
 
 Each node in the diagram has a contextual menu which you can access by right-clicking on the node. From here, you can select some Graphol-specific drawing features to help you to rapidly perform commonly recurring tasks.
 
+![](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/contextual-menu.png)
 
-
-For instance, as shown in Figure 3, it is possible
-to choose the automatic composition of the domain or
-range of a role (resp., attribute), which results in a new
-blank or solid node labeled ‘exists’ being added in the
-diagram, linked to the selected role node through an
-appropriate dashed edge. Eddy also allows to switch
-the direction of the role, by automatically inverting the
-domain and range restriction nodes.
-Moreover, it is possible to easily switch the label of
-a hexagon or a box from the contextual menu, which
-allows to instantly change the kind of operator represented by that node. This operation is syntactically
-controlled in real-time by the system: Eddy is provided
-with a context-aware mechanism that prevents the user
-from selecting an operator node type that would result
-in the composition of an invalid GRAPHOL expression
-(e.g., an intersection node whose inputs are concept
+Here are some examples of the Graphol drawing features which you can use through the contextual menus:
+* you can choose to automatically add the domain or range role on an object property node, which results in a new
+white or black node labeled ‘exists’ to be added to the diagram, linked to the selected node through an input edge
+* you can switch the direction of the role, which inverts the domain and range restriction nodes
+* you can switch the label of a hexagon or a box, which instantly changes the kind of operator represented by that node. This operation is syntactically controlled in real-time by the system: Eddy is provided with a context-aware mechanism that prevents the user from selecting an operator node type that would result in the composition of an invalid Graphol expression

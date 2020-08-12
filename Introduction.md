@@ -15,5 +15,5 @@ suited for engineers, analysts, or designers in general who are used to describi
 
 ### Graphol syntax and meaning
 
-We'll use an example to illustrate Graphol. ![](https://www.obdasystems.com/sites/default/files/lubm_med.jpg)
-
+We'll use the example to illustrate Graphol.
+![](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/graphol-example.jpg)

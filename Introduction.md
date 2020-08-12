@@ -13,3 +13,7 @@ Graphol is a visual ontology language for OWL 2. Graphol's distinguishing featur
 The basic elements of Graphol are borrowed from the Entity-Relationship (ER) model. This makes Graphol (and Eddy) particularly
 suited for engineers, analysts, or designers in general who are used to describing requirements and designing systems through modelling languages like ER or UML class diagrams. 
 
+### Graphol syntax and meaning
+
+We'll use an example to illustrate Graphol. ![](https://www.obdasystems.com/sites/default/files/lubm_med.jpg)
+

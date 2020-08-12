@@ -29,4 +29,4 @@ In OWL complex expressions can be built from named entities (classes, object pro
 The basic idea in Graphol is to represent the ontology as a set of axioms, just like in OWL 2, where edges are used to link expressions together in order to build these axioms. So, essentially, a Graphol ontology is a graph, whose nodes are named entities or operators, and the edges are solid or dashed arrows. The latter denote input to operators, whereas the former denote inclusions.
 
 
-
+For example, the OWL 2 axiom `SubClassOf(:Superpower :Ability)` is captured by the arrow between the rectangles that represent these two classes. For simplicity, inclusion edges between the same expressions and with inverse directions are denoted with a single solid edge with an arrow on both ends, which corresponds to an equivalence axiom expressions.

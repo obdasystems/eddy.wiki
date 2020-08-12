@@ -1,3 +1,3 @@
 # Eddy User Manual
 
-* [Introduction](https://github.com/obdasystems/eddy/wiki/User-Manual/Introduction)
+* [Introduction](https://github.com/obdasystems/eddy/wiki/Introduction)

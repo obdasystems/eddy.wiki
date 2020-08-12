@@ -15,5 +15,18 @@ suited for engineers, analysts, or designers in general who are used to describi
 
 ### Graphol syntax and meaning
 
-We'll use the example to illustrate Graphol.
+We'll use the following example to illustrate Graphol, which models the world of comicbook characters and their abilities. 
+
 ![](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/graphol-example.jpg)
+
+The ontology in the diagram is saying that, among characters, there are Humans, Extraterrestrials, and Metahumans, and these are all three mutually disjoint, so for example a human cannot be an extraterrestrial and vice-versa. 
+Every character has a name, that is a string. Some characters are Villains, whereas others are Superheroes. A Superhero cannot be a Villain and has an enemy. A character can have an Ability. Every ability has a name, which is a string, and some abilities are Superpowers.
+
+You can see that Graphol's representation of the elements that compose the alphabet of the ontology is very similar to ER. So rectangles are used for classes (called entities in ER), diamonds are used for object properties, and circles are used for data properties. Data types such as strings or integers are represented with rounded rectangles.
+
+In OWL complex expressions can be built from named entities (classes, object properties and data properties) and operators. For example, the union of superheroes and villains, denoted in OWL as `ObjectUnionOf(:Superhero :Villain)`, is a complex class expression constructed with the `ObjectUnionOf` operator applied to `:Superhero` and `:Villain`.
+
+The basic idea in Graphol is to represent the ontology as a set of axioms, just like in OWL 2, where edges are used to link expressions together in order to build these axioms. So, essentially, a Graphol ontology is a graph, whose nodes are named entities or operators, and the edges are solid or dashed arrows. The latter denote input to operators, whereas the former denote inclusions.
+
+
+

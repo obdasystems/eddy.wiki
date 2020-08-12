@@ -17,3 +17,7 @@ Once the project is created, you will have access to Eddy's user interface. We'l
 
 ![](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/eddy-screenshotfull.png)
 
+The interface is composed of the following main components:
+
+* the [Main Menu](https://github.com/obdasystems/eddy/wiki/Main-Menu)
+

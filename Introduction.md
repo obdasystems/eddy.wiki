@@ -1,6 +1,6 @@
 # Introduction
 
-This is the user manual for Eddy, the graphical editor for Graphol ontologies. Throughout this tutorial we’ll introduce the Graphol ontology language, and take you through Eddy's features.
+This is the user manual for Eddy, the graphical editor for Graphol ontologies. Throughout this tutorial we’ll introduce the Graphol ontology language, and take you through Eddy's features. Throughout this manual, we assume the reader has some prior knowledge of OWL 2. Otherwise, we recommend reading the [OWL 2 Documentation](https://www.w3.org/TR/owl2-primer/).
 
 ## Graphol
 
@@ -30,3 +30,9 @@ The basic idea in Graphol is to represent the ontology as a set of axioms, just 
 
 
 For example, the OWL 2 axiom `SubClassOf(:Superpower :Ability)` is captured by the arrow between the rectangles that represent these two classes. For simplicity, inclusion edges between the same expressions and with inverse directions are denoted with a single solid edge with an arrow on both ends, which corresponds to an equivalence axiom expressions.
+
+We've established that Graphol expressions are either nodes that represent named entities or a combination of these nodes with nodes that represent operators. Let's take a more in-depth look at the operator nodes. 
+
+These nodes are of two kinds. The first are labeled white and black boxes, used for constructing object and data property restrictions on the domain and range (white for domain, black for range). The label represents the type of restriction: existential quantification, universal quantification, or cardinality restrictions. In general, in Graphol you can add as many white and black boxes as needed to a property.
+The other operators are hexagons, which can be black, representing a disjoint union, or white. In particular, white hexagons can be labeled `and`, `or`, `not`, `inv`, `chain`, and `key`, and each label represents a specific type of relation.
+Expressions are built by connecting these nodes with dashed directed edges ending with a small diamond (called input edges).

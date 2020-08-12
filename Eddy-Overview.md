@@ -15,5 +15,5 @@ If you choose to create a new project, you will be prompted to provide:
 
 Once the project is created, you will have access to Eddy's user interface. We'll use the screenshot below to illustrate the different components.
 
-![](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/eddy-screenshotfull.jpg)
+![](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/eddy-screenshotfull.png)
 

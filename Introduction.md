@@ -36,3 +36,8 @@ We've established that Graphol expressions are either nodes that represent named
 These nodes are of two kinds. The first are labeled white and black boxes, used for constructing object and data property restrictions on the domain and range (white for domain, black for range). The label represents the type of restriction: existential quantification, universal quantification, or cardinality restrictions. In general, in Graphol you can add as many white and black boxes as needed to a property.
 The other operators are hexagons, which can be black, representing a disjoint union, or white. In particular, white hexagons can be labeled `and`, `or`, `not`, `inv`, `chain`, and `key`, and each label represents a specific type of relation.
 Expressions are built by connecting these nodes with dashed directed edges ending with a small diamond (called input edges).
+
+Finally, Graphol uses a special representation to draw functional object and data properties: to represent a functional object or data property Grapho a double blank border on the node, whereas to represent an inverse functional object property, it
+uses a double solid border on the node, and to represent an object property that is both functional and inverse functional it uses a combination of a double blank and solid border. 
+
+For a more detailed introduction to the Graphol ontology language, we refer to [this documentation](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/Graphol-OWL.pdf).

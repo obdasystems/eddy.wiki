@@ -36,3 +36,15 @@ The **View** menu allows you to select which components of the interface to show
 * Prefixed IRI
 * Simple Name
 * Label, in which case you can choose the preferred language between the predefined ones and, eventually, any custom ones you might have added.
+
+## Ontology
+
+The **Ontology** menu lets you access Eddy's [syntactic and semantic validation](https://github.com/obdasystems/eddy/wiki/Validation) features, and the [Ontology Manager](https://github.com/obdasystems/eddy/wiki/Ontology-Manager).
+
+## Tools
+
+The **Tools** menu gives access to the **System Log**, and allows to install new plugins.
+
+## Window
+
+The **Window** menu 

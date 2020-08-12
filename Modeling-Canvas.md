@@ -24,7 +24,19 @@ Each node in the diagram has a contextual menu which you can access by right-cli
 
 ### Annotations
 
+Selecting the **Annotations** option open up the **Annotations Tab** in the **IRI Builder**. You can add one or more _annotations_ to any IRI in the ontology, by selecting the annotation property, which specifies what kind of annotation you are building, typing in the content, and defining the content type. In case of `PlainLiterals`, you can also choose the language. 
+
+![](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/annotation1.png)
+
+By default, the rdfs:label annotation type must be used to define the label (or labels, if you wish to add more than one) of an IRI.
+
+![](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/annotation2.png)
+
 ### Occurrences
+
+Eddy allows to repeat the same entity in the ontology through multiple nodes. This is necessary because entities that occur in numerous axioms in the ontology would otherwise be represented by a single node with numerous outgoing or incoming edges, which could create layout and comprehension issues. Additionally, in Eddy an ontology can be composed by several diagrams, so this representation through multiple nodes can occur even across different diagrams.
+
+The **Occurrences** option lets you quickly move from one occurrence to the other of a given entity in the ontology.  
 
 ### Compose
 

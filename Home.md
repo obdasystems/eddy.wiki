@@ -1,4 +1,4 @@
 # Welcome to the eddy wiki!
 
 
-* Eddy User Manual
+* [Eddy User Manual](https://github.com/obdasystems/eddy/wiki/user-manual)

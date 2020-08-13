@@ -1,6 +1,6 @@
 # The Modeling Canvas
 
-The Modeling Canvas is placed at the center of the interface, and manages the ontology diagrams through tabs. By clicking on one of the tabs you open the respective diagram. Once you have opened the diagram, you can start editing it.
+The **Modeling Canvas** is placed at the center of the interface, and manages the ontology diagrams through tabs. By clicking on one of the tabs you open the respective diagram. Once you have opened the diagram, you can start editing it.
 
 ## Adding a resource to the ontology: the IRI Builder
 

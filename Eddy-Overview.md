@@ -2,6 +2,11 @@
 
 Eddy is designed around a modular architecture, where the core component is enriched by additional features through plugins.
 
+## Installation
+
+[Here](https://github.com/obdasystems/eddy/releases) you can find Eddy's official releases. Choose the executables for Windows, macOS, or Linux. Each executable includes the redistributable version of the Oracle JVM (i.e., Oracle JRE 1.8), which is necessary to execute
+Eddy.
+
 ## Welcome window: creating a new project
 
 After installing and launching Eddy, you will see the Welcome window, from which you will be able to Create a new project, open an existing project, and you will see a list of the most recent projects you have worked on.

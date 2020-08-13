@@ -16,16 +16,9 @@ Even though in principle a diagram designed in Eddy does not contain errors, thi
 
 ## Semantic Validation
 
-Eddy is also equipped with semantic reasoning capabilities through the integration of an external OWL
-2 reasoner, i.e., HermiT [24]. This allows the user to
-semantically validate the ontology by checking its consistency (i.e., whether it admits at least one model) or
-identifying unsatisfiable predicates (i.e., predicates that
-must have an empty interpretation in every model). If
-the ontology is inconsistent or one or more of its predicates are unsatisfiable, then Eddy provides the user
-with feedback regarding these malformations through
-their explanations, which are given both in graphical
-form by highlighting the Graphol axioms, and in textual form, through the OWL 2 axioms expressed in
-Functional Style syntax [47]
-We finally remark that the implementation of the semantic checks is based on the OWL API11, a popular library for the creation, manipulation and serialization of OWL ontologies. Thus, despite the fact that in
-its current version Eddy uses the Hermit reasoner, any
-other OWL reasoner supporting explanation functionalities could be easily adopted in its place.
+Eddy is also equipped with semantic reasoning capabilities through the integration of HermiT, an OWL 2 reasoner. This allows you to
+semantically validate the ontology by checking whether it is consistent or not, and whether any of the entities are not consistent.
+
+Finally, Eddy also allows you to check whether your ontology is compliant to the OWL 2 DL Semantics.
+
+Both these features are accessible through buttons in the **Reasoner** section of the [Toolbar](https://github.com/obdasystems/eddy/wiki/Toolbar).

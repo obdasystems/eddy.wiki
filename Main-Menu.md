@@ -19,7 +19,9 @@ From the **File** menu item, you can create a new diagram or open a project, sav
 
 Through the **Import Ontology** option, you can import the Graphol diagrams from external ontology projects into your current project. The import procedure will create new diagrams in your project, one for each selected diagram, and add all the ontology metadata as well.
 
-By default, when saving Graphol diagrams, Eddy adopts a proprietary XML-based file format, which we simply call `graphol`. In addition to the default format, through the **Export Ontology** option, Eddy allows to export one or more Graphol diagrams in OWL 2 formats, to support interaction with third-party tools such as OWL 2 reasoners and editors like Protégé. Currently supported OWL 2 syntaxes are: Functional-Style syntax, Manchester OWL syntax, RDF/XML syntax for OWL and Turtle syntax. The user can either choose to export the whole Graphol ontology into OWL 2, or to export only specific diagrams or only specific types of OWL 2 axioms. From a technical standpoint, the OWL 2 serialisation of Graphol ontologies has been performed with the help of the OWL API, which allows us to ensure compatibility between the OWL 2 serialisation of Graphol ontologies produced by Eddy and the majority of OWL 2 reasoners and editors.
+By default, when saving Graphol diagrams, Eddy adopts a proprietary XML-based file format, which we simply call `graphol`. In addition to the default format, through the **Export Ontology** option, Eddy allows to export one or more Graphol diagrams in OWL 2 formats, to support interaction with third-party tools such as OWL 2 reasoners and editors like Protégé. Currently supported OWL 2 syntaxes are: Functional-Style syntax, Manchester OWL syntax, RDF/XML syntax for OWL and Turtle syntax. The user can either choose to export the whole Graphol ontology into OWL 2, or to export only specific diagrams or only specific types of OWL 2 axioms. 
+
+From a technical standpoint, the OWL 2 serialisation of Graphol ontologies has been performed with the help of the OWL API, which allows us to ensure compatibility between the OWL 2 serialisation of Graphol ontologies produced by Eddy and the majority of OWL 2 reasoners and editors.
 
 ### Export Ontology diagrams
 
@@ -47,4 +49,8 @@ The **Tools** menu gives access to the **System Log**, and allows to install new
 
 ## Window
 
-The **Window** menu 
+The **Window** menu let you open/close the diagrams in the Modeling Canvas.
+
+## Help
+
+The **Help** menu provides a search functionality, and links to all of Graphol and Eddy's relevant websites.

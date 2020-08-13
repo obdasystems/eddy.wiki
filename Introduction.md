@@ -1,6 +1,6 @@
 # Introduction
 
-This is the user manual for Eddy, the graphical editor for Graphol ontologies. Throughout this tutorial we’ll introduce the Graphol ontology language, and take you through Eddy's features. Throughout this manual, we assume the reader has some prior knowledge of OWL 2. Otherwise, we recommend reading the [OWL 2 Documentation](https://www.w3.org/TR/owl2-primer/).
+This is the user manual for Eddy, the graphical editor for Graphol ontologies. Throughout this tutorial we’ll introduce the Graphol ontology language, and take you through Eddy's features. We assume the reader has some prior knowledge of OWL 2. Otherwise, we recommend reading the [OWL 2 Documentation](https://www.w3.org/TR/owl2-primer/).
 
 ## Graphol
 

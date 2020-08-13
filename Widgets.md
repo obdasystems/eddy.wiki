@@ -32,7 +32,7 @@ IRI properties include the IRI, simple name, and label of the entity and, in the
 Node properties instead include the ID of the node, its identity, and its color. Changes to node properties are performed on, and limited to, the specific node. For example, changing the color of the node will modify the color of the
 node selected only, and will not affect other nodes representing the same IRI (if there are any).
 
-** The Ontology Explorer
+## The Ontology Explorer
 
 Finally, the **Ontology Explorer** provides a tree-view structure of the IRIs of the ontology, each of which is rendered accordingly to the selection made in the **Render by** option of the **View** submenu.
 
@@ -41,6 +41,6 @@ Finally, the **Ontology Explorer** provides a tree-view structure of the IRIs of
 Clicking on any IRI expands its node in the tree so you can see all the nodes in the diagrams of the ontology that represent it. Each node is identified by its ID and a colored icon which reflects the type of the node. 
 The widget also provides a useful search field to filter the IRIs in the tree-view by showing only those matching the entered input.
 
-** The Overview Widget
+## The Overview Widget
 
 The **Overview** widget gives you a bird's eye view of the currently selected diagram, so you can easily move from one area to the next by clicking on any area of the Overview.

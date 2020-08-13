@@ -6,7 +6,7 @@ The **Modeling Canvas** is placed at the center of the interface, and manages th
 
 If you wish to add a new resource to the ontology, you can select a Class, Object Property, Data Property, Datatype, Individual or Literal node from the **Palette**, and drag it into the currently selected diagram. 
 
-This operation will trigger the opening of the **IRI Builder**, through which you can define the new IRI, and add it to the ontology. Like any resource, the IRI of the element is defined by a combination of a **prefix** (which is assigned to a namespace) and the **simple name** of the element. The former is chosen from a drop-down **Prefix** list, the latter is written into the **Input** text area.
+This operation will trigger the opening of the **IRI Builder**, through which you can define the new IRI, and add it to the ontology. Like any resource, the IRI of the element is defined by a combination of the **prefix** (which is assigned to a namespace) you choose and the input you provide. The former is chosen from a drop-down **Prefix** list, the latter is written into the **Input** text area.
 
 ## Drawing Functionalities
 

@@ -6,4 +6,5 @@
 * [Modeling Canvas](https://github.com/obdasystems/eddy/wiki/Modeling-Canvas)
 * [Toolbar](https://github.com/obdasystems/eddy/wiki/Toolbar)
 * [Widgets](https://github.com/obdasystems/eddy/wiki/Widgets)
+* [The Ontology Manager](https://github.com/obdasystems/eddy/wiki/Ontology-Manager)
 * [Checking your Ontology](https://github.com/obdasystems/eddy/wiki/Validation)

@@ -34,10 +34,10 @@ The **Edit** menu allows you to perform diagram editing operations such as Undo/
 ## View
 
 The **View** menu allows you to select which components of the interface to show or to hide, among the toolbars and widgets, and also lets you choose the rendering for the elements in the ontology. The rendering options are:
-* Full IRI
-* Prefixed IRI
-* Simple Name
-* Label, in which case you can choose the preferred language between the predefined ones and, eventually, any custom ones you might have added.
+* **Full IRI**
+* **Prefixed IRI**
+* **Simple Name**
+* **Label**, in which case you can choose the preferred language between the predefined ones and, eventually, any custom ones you might have added.
 
 ## Ontology
 

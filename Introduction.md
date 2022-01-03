@@ -40,4 +40,4 @@ Expressions are built by connecting these nodes with dashed directed edges endin
 Finally, Graphol uses a special representation to draw functional object and data properties: to represent a functional object or data property Grapho a double blank border on the node, whereas to represent an inverse functional object property, it
 uses a double solid border on the node, and to represent an object property that is both functional and inverse functional it uses a combination of a double blank and solid border. 
 
-For a more detailed introduction to the Graphol ontology language, we refer to [this documentation](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/Graphol-OWL.pdf).
+For a more detailed introduction to the Graphol ontology language, we refer to [this documentation](https://github.com/obdasystems/eddy/tree/develop/resources/documentation).

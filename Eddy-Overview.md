@@ -4,7 +4,7 @@ Eddy is designed around a modular architecture, where the core component is enri
 
 ## Installation
 
-[Here](https://github.com/obdasystems/eddy/releases) you can find Eddy's official releases. Choose the executables for Windows, macOS, or Linux. Each executable includes the redistributable version of the Oracle JVM, which is necessary to execute
+[Here](https://github.com/obdasystems/eddy/releases) you can find Eddy's official releases. Choose the executables for Windows, macOS, or Linux. Each executable includes the redistributable version of the OpenJDK JVM, which is necessary to execute
 Eddy.
 
 ## Welcome window: creating a new project

@@ -37,7 +37,9 @@ These nodes are of two kinds. The first are labeled white and black boxes, used 
 The other operators are hexagons, which can be black, representing a disjoint union, or white. In particular, white hexagons can be labeled `and`, `or`, `not`, `inv`, `chain`, and `key`, and each label represents a specific type of relation.
 Expressions are built by connecting these nodes with dashed directed edges ending with a small diamond (called input edges).
 
-Finally, Graphol uses a special representation to draw functional object and data properties: to represent a functional object or data property Grapho a double blank border on the node, whereas to represent an inverse functional object property, it
+Finally, Graphol uses a special representation to draw functional object and data properties: to represent a functional object or data property Graphol uses a double blank border on the node, whereas to represent an inverse functional object property, it
 uses a double solid border on the node, and to represent an object property that is both functional and inverse functional it uses a combination of a double blank and solid border. 
 
-For a more detailed introduction to the Graphol ontology language, we refer to [this documentation](https://github.com/obdasystems/eddy/tree/develop/resources/documentation).
+For a more detailed introduction to the Graphol ontology language, we refer to the following documentation:
+1) [Graphol Introduction](documentation/Graphol-OWL.pdf)
+2) [Graphol Syntax Reference](documentation/GrapholSyntax.pdf)

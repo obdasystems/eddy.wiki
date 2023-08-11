@@ -17,7 +17,7 @@ suited for engineers, analysts, or designers in general who are used to describi
 
 We'll use the following example to illustrate Graphol, which models the world of comicbook characters and their abilities. 
 
-[](http://www.obdasystems.com/sites/default/files/EddyUserManual-images/graphol-example.jpg)
+![Schermata 2023-08-11 alle 11 12 20](https://github.com/obdasystems/eddy/assets/8250758/0d1b80c3-e4ff-4ac6-a568-740921b31cee)
 
 The ontology in the diagram is saying that, among characters, there are Humans, Extraterrestrials, and Metahumans, and these are all three mutually disjoint, so for example a human cannot be an extraterrestrial and vice-versa. 
 Every character has a name, that is a string. Some characters are Villains, whereas others are Superheroes. A Superhero cannot be a Villain and has an enemy. A character can have an Ability. Every ability has a name, which is a string, and some abilities are Superpowers.
